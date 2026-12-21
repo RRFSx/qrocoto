@@ -26,20 +26,19 @@ case ${MACHINE} in
   derecho)
     ROCOTOMODULE=/glade/work/geguo/rocoto/modulefiles
     ;;
-  jet)
-    ROCOTOMODULE=/lfs5/BMC/nrtrr/gge/rocoto/modulefiles
-    ;;
   orion)
-    ROCOTOMODULE=/work/noaa/zrtrr/gge/rocoto/modulefiles
+    ROCOTOMODULE=/work3/noaa/zrtrr/gge/rocoto/modulefiles
     ;;
   hercules)
-    ROCOTOMODULE=/work/noaa/zrtrr/gge/hercules/rocoto/modulefiles
+    ROCOTOMODULE=/work3/noaa/zrtrr/gge/rocoto/modulefiles
     ;;
   gaeac?)
     if [[ -d /gpfs/f5 ]]; then
       ROCOTOMODULE=/to/be/added
     elif [[ -d /gpfs/f6 ]]; then
       ROCOTOMODULE=/gpfs/f6/arfs-gsl/world-shared/gge/rocoto/modulefiles
+    elif [[ -d /gpfs/f7 ]]; then
+      ROCOTOMODULE=/gpfs/f7/arfs-gsl/world-shared/gge/rocoto/modulefiles
     else
       echo "unsupported gaea cluster: ${MACHINE}"
     fi
